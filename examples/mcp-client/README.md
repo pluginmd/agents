@@ -22,6 +22,8 @@ The UI lets you add MCP server URLs, see their connection state, browse their to
 
 To test with an authenticated server, run [`mcp-worker-authenticated`](../mcp-worker-authenticated/) alongside this example and add its URL. For **Stateless Elicitation**, run [`mcp-elicitation-mrtr`](../mcp-elicitation-mrtr/) and call `increase-counter`. To test pushed form- and URL-mode **Legacy Elicitation**, run [`mcp-elicitation`](../mcp-elicitation/). Each endpoint is `/mcp` (for example, `http://localhost:8787/mcp`).
 
+To quick-test against a public, zero-auth remote Streamable HTTP server without launching a second local worker, you can add `https://healthvietnam.com/mcp` ([Health Vietnam](https://github.com/healthvietnam/healthvietnam.com), exposing 12 read-only tools for WHO Asia-Pacific clinical/nutrition calculators and multilingual health references; pass an explicit `User-Agent` via `transport.headers` when needed for WAF compatibility).
+
 ## Environment variables
 
 Copy `.env.example` to `.env` if you need to override the OAuth callback host:
